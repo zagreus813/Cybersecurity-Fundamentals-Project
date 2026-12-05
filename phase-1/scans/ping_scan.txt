@@ -1,0 +1,5 @@
+# Nmap 7.991 scan initiated Sat Dec  5 02:56:38 2026 as: /usr/lib/nmap/nmap -sn -oN ping_scan.txt 192.168.89.128
+Nmap scan report for 192.168.89.128
+Host is up (0.0012s latency).
+MAC Address: 00:0C:29:5B:DD:6D (VMware)
+# Nmap done at Sat Dec  5 02:56:43 2026 -- 1 IP address (1 host up) scanned in 4.63 seconds
