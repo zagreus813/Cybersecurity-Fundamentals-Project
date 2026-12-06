@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Sat Dec  5 03:15:18 2026 as: /usr/lib/nmap/nmap -sS -p 8080,7777,9999 -oN syn_scan.txt 192.168.89.128
+Nmap scan report for 192.168.89.128
+Host is up (0.00087s latency).
+
+PORT     STATE    SERVICE
+7777/tcp closed   cbt
+8080/tcp open     http-proxy
+9999/tcp filtered abyss
+MAC Address: 00:0C:29:5B:DD:6D (VMware)
+
+# Nmap done at Sat Dec  5 03:15:24 2026 -- 1 IP address (1 host up) scanned in 5.91 seconds
